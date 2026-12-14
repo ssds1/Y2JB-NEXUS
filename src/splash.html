@@ -1,29 +1,60 @@
-<!--
- * Copyright (C) 2025 Gezine
- *
- * This software may be modified and distributed under the terms
- * of the MIT license.  See the LICENSE file for details.
- * -->
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Y2JB</title>
+    <meta charset="UTF-8">
+    <title>Y2JB NEXUS</title>
     <style>
-        body {
-            font-family: monospace;
-            background: #000;
-            color: #fff;
+        html, body {
+            background-color: #050505 !important;
             margin: 0;
             padding: 0;
+            height: 100vh;
             overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Courier New', monospace;
         }
-        #output div {
-            white-space: pre;
+        .matrix-frame {
+            border: 2px solid #00ff41;
+            box-shadow: 0 0 25px rgba(0, 255, 65, 0.6), inset 0 0 15px rgba(0, 255, 65, 0.3);
+            background-color: #000000;
+            width: 92vw;
+            height: 92vh;
+            padding: 20px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        /* خط زينة فوق */
+        .matrix-frame::before {
+            content: "SYS.INIT // Y2JB NEXUS";
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: #050505;
+            color: #00ff41;
+            padding: 0 10px;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        #output {
+            color: #00ff41;
+            font-size: 15px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            flex: 1;
+            text-shadow: 0 0 5px rgba(0, 255, 65, 0.5);
         }
     </style>
 </head>
 <body>
+    <div class="matrix-frame">
+        <div id="output"></div>
+    </div>
     <script src="main.js"></script>
 </body>
 </html>
